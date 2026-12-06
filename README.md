@@ -1,2 +1,1 @@
-This is my portfolio for TSIS #01.
-feature/update-readme
+This portfolio was built using React and Tailwind CSS for TSIS #0
